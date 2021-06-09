@@ -18,6 +18,11 @@ goproc myprocedure(arg1, arg2, 100)
 goproc procedurewithnoarguments
 ```
 
+### Calling Built-In Functions
+```
+extern print("Hello there")
+```
+
 ### Function definition
 ```
 proc myfunc(arg) {
@@ -29,13 +34,18 @@ proc recurse {
 }
 ```
 
-Dynamic Array Allocation
+### Dynamic Array Allocation
 ```
 set myarray to alloc[mysize]
 set myarray to alloc[100]
 ```
 
-String literals
+### String literals
 ```
 set mymsg to "Well, hello there!"
+```
+
+### Including external code
+```
+include "myothersrc.txt"
 ```
