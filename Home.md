@@ -1,1 +1,7 @@
-Welcome to the minima wiki!
+# Minima
+Minima is a general purpose, procedural programming-language supporting structured-programming, lexical variable-scopes, and recursion. Minima's runtime is supported by a custom-developed virtual machine with an instruction-set specifically designed with control flow and recursion in mind. 
+
+## Table of Contents
+* The Language
+  * [The Syntax](https://github.com/TheRealMichaelWang/minima/wiki/Syntax)
+  * [Built-in Procedures](https://github.com/TheRealMichaelWang/minima/wiki/BuiltIns)
