@@ -1,5 +1,10 @@
 # Minima's Syntax
 
+### Comments/Remarks
+```
+rem this is a comment
+```
+
 ### Variable assignment
 ```
 set myvar to anothervar
@@ -21,8 +26,10 @@ set myvar[1] to 100
 ```
 goproc myprocedure(arg1, arg2, 100)
 goproc procedurewithnoarguments
+
+goproc subproc as object(arg1) rem this is a sub-proc call
 ```
-Note: All arguments, by default, are passed in by reference in a procedure call.
+Note: All arguments, by default, are passed in by reference in a procedure call. For more information regarding record sub-procedures, refer to [this wiki page](https://github.com/TheRealMichaelWang/minima/wiki/Records).
 
 ### Calling Built-In Procedures
 ```
@@ -51,6 +58,19 @@ set myarray to alloc[100]
 ```
 set mymsg to "Well, hello there!"
 ```
+
+### Define a Record
+```
+record person {
+  name
+  age
+  proc init(name, age) {
+    this.name = name
+    this.age = age
+  }
+}
+```
+Seriously, go read [this page](https://github.com/TheRealMichaelWang/minima/wiki/Records) for more need-to-know stuff on records.
 
 ### Including external code
 ```
