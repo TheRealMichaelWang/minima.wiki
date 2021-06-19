@@ -22,7 +22,6 @@ record person {
 }
 ```
 Simply type the identifier inside a records body. You can access it by placing the properties identifier after a `.` token (ie ```object.property```, ```object.subobject.property```).
-goproc is_old as michael(40)
 
 To include augments with a call on a record's sub-procedure, simply include the ```(``` and ```)``` tokens with your arguments encapsulated as you normally would. The above example would run the procedure ```is_old``` on ```michael``` with a limit of 40.
 
@@ -74,8 +73,14 @@ extern print(myrec.property.anotherproperty)
 Simply use the ```.``` notation to access a record's property.
 
 ### Calling a Record's Sub-Procedure
+It should be noted that you can only call a sub-procedure on a record if the sub-procedure is part of the said record's prototype.
 ```
 set michael to new person("Michael", 15)
 goproc print as michael
 ```
 To call a record's sub-procedure , type the ```as``` keyword followed by the record-value to invoke a sub-procedure method. The above example would call person's sub-procedure ```print``` on the ```person``` object ```michael```.
+
+```
+goproc is_old as michael(40)
+```
+The above example calls the sub-procedure ```is_old``` on ```michael```. It would produce an output of ```"still young"``` as michael is not an ancient 40 years old.
