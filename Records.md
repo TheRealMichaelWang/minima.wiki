@@ -43,8 +43,13 @@ To define an initializer, define a sub-procedure using the identifier ```init```
 ### Declaring a Procedure
 ```
 record person {
-  name,
+  name
   age
+
+  proc init(name, age) {
+    set this.name to name
+    set this.age to age
+  }
 
   proc print {
     extern print("Name:", this.name, " Age:", this.age)
