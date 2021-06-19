@@ -11,6 +11,22 @@ record myrecord {
 ```
 However it should be noted that all records need an initializer (Minima's equivalent of a constructor) to initialize a new record object of the said type.
 
+### Declare a property
+```
+record person {
+  name
+  age
+  email
+  phone
+  address
+}
+```
+
+Simply type the identifier inside a records body. You can access it by placing the properties identifier after a `.` token (ie ```object.property```, ```object.subobject.property```).
+goproc is_old as michael(40)
+```
+To include augments with a call on a record's sub-procedure, simply include the ```(``` and ```)``` tokens with your arguments encapsulated as you normally would. The above example would run the procedure ```is_old``` on ```michael``` with a limit of 40.
+
 ### Declaring an Initializer
 ```
 record person {
@@ -48,19 +64,18 @@ To define a sub-procedure for a record, declare a procedure using the ```proc```
 
 To do self-referencing (getting the callee object of the said records type), use the ```this``` keyword. ```this``` is actually an reference to the calling object. 
 
-### Declare a property
-```
-record person {
-  name
-  age
-  email
-  phone
-  address
-  property1
-}
-```
+## Using a Record
 
-Simply type the identifier inside a records body. You can access it by placing the properties identifier after a `.` token (ie ```object.property```, ```object.subobject.property```).
-goproc is_old as michael(40)
+### Accessing a property
 ```
-To include augments with a call on a record's sub-procedure, simply include the ```(``` and ```)``` tokens with your arguments encapsulated as you normally would. The above example would run the procedure ```is_old``` on ```michael``` with a limit of 40.
+extern print(myrec.property.anotherproperty)
+```
+Simply use the ```.``` notation to access a record's property.
+
+### Calling a Record's Sub-Procedure
+```
+set michael to new person("Michael", 15)
+goproc print as michael
+```
+To call a record's sub-procedure , type the ```as``` keyword followed by the record-value to invoke a sub-procedure method. The above example would call person's sub-procedure ```print``` on the ```person``` object ```michael```.
+```
