@@ -48,14 +48,6 @@ To define a sub-procedure for a record, declare a procedure using the ```proc```
 
 To do self-referencing (getting the callee object of the said records type), use the ```this``` keyword. ```this``` is actually an reference to the calling object. 
 
-## Calling a Record's Sub-Procedure
-```
-set michael to new person("Michael", 15)
-goproc print as michael
-```
-To call a record's sub-procedure , type the ```as``` keyword followed by the record-value to invoke a sub-procedure method. The above example would call person's sub-procedure ```print``` on the ```person``` object ```michael```.
-```
-
 ### Declare a property
 ```
 record person {
