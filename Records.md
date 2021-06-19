@@ -1,5 +1,5 @@
 # Records
-Records are the Minima equivalent to structs in C, however they do support sub-procedures and object-messaging. Unlike many other object-oriented programming languages, Minima does not support polymorphism.  
+Records are the Minima equivalent to structs in C, however they do support sub-procedures and object-messaging. Unlike many other object-oriented programming languages, Minima does not support subtype polymorphism.  
 
 ## Declaring a Record
 A record can be declared using the record keyword succeeded by an identifier.
