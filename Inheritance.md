@@ -55,8 +55,7 @@ Use the ```extend``` keyword to make a derived-record inherit a base-record. A d
   *```this.base.name``` and ```this.base.age``` from within one of ```student```'s sub-procedure
   *```michael.base.name``` and ```michael.base.age``` from outside.
 * Inherits the base-records methods. In the example above ```student``` inherits all of ```person```'s sub-procedures (```can_drink```, and ```print```). That means you can call ```goproc can_drink as michael```, and it would work - ```student``` which is a ```person``` - any student object (i.e. ```michael```) can call any procedure defined in ```student```. However, a ```person``` object cannot use any of ```student```'s sub-procedures because ```person``` is NOT a ```student```. 
+**Note:** that once a class already has a base-class attached to it, it can no longer inherit/extend any more base-classes. 
 
 ### Overriding a Base-Record Sub-Procedure
 To override a base-record sub-procedure, simply define a sup-procedure in the derived-class. However, to call a keyword, you must invoke the base record's method through the ```this.base``` keyword - which simply gets an instance of the current derived-record as it's base-record's type. In the above example, ```michael```, a ```student``` object, calls a ```person``` sub-procedure ```print``` through the ```this.base``` keyword.
-
-**Note:** that once a class already has a base-class attached to it, it can no longer inherit/extend any more base-classes. 
