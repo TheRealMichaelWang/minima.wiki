@@ -4,7 +4,8 @@ Minima is a general purpose, procedural programming-language supporting structur
 ## Table of Contents
 * The Language
   * [The Syntax](https://github.com/TheRealMichaelWang/minima/wiki/Syntax)
-    * [Records](https://github.com/TheRealMichaelWang/minima/wiki/Records)
+  * [Records](https://github.com/TheRealMichaelWang/minima/wiki/Records)
+    * [Inheritance](https://github.com/TheRealMichaelWang/minima/wiki/Inheritance)
   * Library Calls
     * [Built-in Procedures](https://github.com/TheRealMichaelWang/minima/wiki/BuiltIns)
     * Minima Standard Library (found in ```stl.zip``` in the release page)
