@@ -6,7 +6,7 @@ Type ```include "list.min"``` to include this library. If that isn't working, pl
 * The *unzipped* contents of ```stl.zip``` are placed in the *working directory* of ```minima.exe```.
 * Your version of minima is up to date. 
 
-## Example
+## An Example
 ```
 include "list.min"
 
