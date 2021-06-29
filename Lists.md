@@ -33,7 +33,7 @@ This is an abstract record that implements a doubly-linked list.
 | Head | Node | Represents the head node of the list.
 | Tail | Node | Represents the tail node of the lsit.
 
-## Initializers
+### Initializers
 | Usage | Expected Arguments | Functionality |
 | --- | --- | --- |
 | ```new list``` | 0 | Initializes an empty list. This is the default initializer for `list`. |
