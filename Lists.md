@@ -22,7 +22,10 @@ while list.size {
 }
 ```
 
-## Properties
+## List
+This is an abstract record that implements a doubly-linked list.
+
+### Properties
 **Note: It is recommended that you do NOT change any of these properties - only read them.**
 | Identfier | Type | Purpose
 | --- | --- | --- |
@@ -36,7 +39,7 @@ while list.size {
 | ```new list``` | 0 | Initializes an empty list. This is the default initializer for `list`. |
 | ```new list(array)``` | 1 | Initializes an empty list, then adds the contents of the array into the list. |
 
-## Procedures
+### Procedures
 | Usage | Expected Arguments | Functionality |
 | --- | --- | --- |
 | ```goproc front as list``` | 0 | Returns a reference to the first element in the list. If the list is empty, return null. |
