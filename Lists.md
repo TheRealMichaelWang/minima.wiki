@@ -42,10 +42,10 @@ This is an abstract record that implements a doubly-linked list.
 ### Procedures
 | Identifier | Expected Arguments | Functionality |
 | --- | --- | --- |
-| ```front``` | | Returns a reference to the first element in the list. If the list is empty, return null. |
-| ```back``` | | Returns a reference to the last element in the list. If the list is empty, return null. |
-| ```push_front``` | value | Inserts a value to the beginning of the list. |
-| ```push_back``` | value | Inserts a value to the end of the list. |
-| ```pop_front``` | 0 | Returns the front of the list, and removes it. If the list is empty, return null |
-| ```pop_back``` | 0 | Returns the back of the list, and removes it. If the list is empty, return null |
-| ```array``` | 0 | Returns an array representation of the list. Note that the returned array is a "shallow copy" |
+| front | | Returns a reference to the first element in the list. If the list is empty, return null. |
+| back | | Returns a reference to the last element in the list. If the list is empty, return null. |
+| push_front | value | Inserts a value to the beginning of the list. |
+| push_back | value | Inserts a value to the end of the list. |
+| pop_front | | Returns the front of the list, and removes it. If the list is empty, return null |
+| pop_back | | Returns the back of the list, and removes it. If the list is empty, return null |
+| array | | Returns an array representation of the list. Note that the returned array is a "shallow copy" |
