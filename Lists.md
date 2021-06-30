@@ -40,12 +40,12 @@ This is an abstract record that implements a doubly-linked list.
 | ```new list(array)``` | 1 | Initializes an empty list, then adds the contents of the array into the list. |
 
 ### Procedures
-| Usage | Expected Arguments | Functionality |
+| Identifier | Expected Arguments | Functionality |
 | --- | --- | --- |
-| ```goproc front as list``` | 0 | Returns a reference to the first element in the list. If the list is empty, return null. |
-| ```goproc back as list``` | 0 | Returns a reference to the last element in the list. If the list is empty, return null. |
-| ```goproc push_front as list(value)``` | 1 | Inserts a value to the beginning of the list. |
-| ```goproc push_back as list(value)``` | 1 | Inserts a value to the end of the list. |
-| ```goproc pop_front as list(value)``` | 0 | Returns the front of the list, and removes it. If the list is empty, return null |
-| ```goproc pop_back as list(value)``` | 0 | Returns the back of the list, and removes it. If the list is empty, return null |
-| ```goproc array as list``` | 0 | Returns an array representation of the list. Note that the returned array is a "shallow copy" |
+| ```front``` | | Returns a reference to the first element in the list. If the list is empty, return null. |
+| ```back``` | | Returns a reference to the last element in the list. If the list is empty, return null. |
+| ```push_front``` | value | Inserts a value to the beginning of the list. |
+| ```push_back``` | value | Inserts a value to the end of the list. |
+| ```pop_front``` | 0 | Returns the front of the list, and removes it. If the list is empty, return null |
+| ```pop_back``` | 0 | Returns the back of the list, and removes it. If the list is empty, return null |
+| ```array``` | 0 | Returns an array representation of the list. Note that the returned array is a "shallow copy" |
