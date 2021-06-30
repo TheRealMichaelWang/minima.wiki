@@ -2,7 +2,7 @@
 The code found in this file implements a few wrapper methods around ```extern random``` to facilitate random number generation.
 
 ## Usage
-Type ```include "list.min"``` to include this library. If that isn't working, please make sure that:
+Type ```include "random.min"``` to include this library. If that isn't working, please make sure that:
 * The *unzipped* contents of ```stl.zip``` are placed in the *working directory* of ```minima.exe```.
 * Your version of minima is up to date. 
 
