@@ -9,6 +9,6 @@ Minima is a general purpose, procedural programming-language supporting structur
     * [Operator Overloading](https://github.com/TheRealMichaelWang/minima/wiki/Operator-Overloading)
   * Library Calls
     * [Built-in Procedures](https://github.com/TheRealMichaelWang/minima/wiki/BuiltIns)
-    * Minima Standard Library (found in ```stl.zip``` in the release page)
+    * Minima Standard Library
       * [Lists (```list.min```)](https://github.com/TheRealMichaelWang/minima/wiki/Lists)
       * [Random (```random.min```)](https://github.com/TheRealMichaelWang/minima/wiki/Random)
