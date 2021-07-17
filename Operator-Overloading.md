@@ -33,7 +33,11 @@ record complex {
 
   rem Purpose: Overloads the subtract operator
   proc - (complex) {
-    return new complex(this.real - complex.real, this.imaginary - complex.imaginary)
+    if op_order {
+      return new complex(this.real - complex.real, this.imaginary - complex.imaginary)
+    }
+    else {
+      return new complex(complex.real - this.real, complex.imaginary - this.imaginary)
   }
 
   rem Purpose: Overloads the multiply operator
@@ -50,3 +54,7 @@ set c to a * b
 goproc print as c
 
 ```
+
+Note that when you define an operator overload it will always be invoked without regard to whether the object came first, or came second. That's why it's important to always note the ```op_order``` flag when implementing an operator overload.
+
+**Note:** Keep in mind ```op_order``` indicates whether the current object is the *first* operand or the *second* operand.
