@@ -12,3 +12,4 @@ Minima is a general purpose, procedural programming-language supporting structur
     * Minima Standard Library
       * [Lists (```list.min```)](https://github.com/TheRealMichaelWang/minima/wiki/Lists)
       * [Random (```random.min```)](https://github.com/TheRealMichaelWang/minima/wiki/Random)
+* [Installation](https://github.com/TheRealMichaelWang/minima/wiki/Installation)
