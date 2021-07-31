@@ -38,6 +38,7 @@ record complex {
     }
     else {
       return new complex(complex.real - this.real, complex.imaginary - this.imaginary)
+    }
   }
 
   rem Purpose: Overloads the multiply operator
